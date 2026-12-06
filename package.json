@@ -1,0 +1,37 @@
+{
+  "name": "investor-one-pager",
+  "version": "0.1.0",
+  "description": "An Agent Skill for creating and refining investor-ready one-page pitch briefs with domain expert roles and mandatory independent investor review.",
+  "type": "module",
+  "license": "Apache-2.0",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yumarea/investor-one-pager.git"
+  },
+  "homepage": "https://github.com/yumarea/investor-one-pager#readme",
+  "bugs": {
+    "url": "https://github.com/yumarea/investor-one-pager/issues"
+  },
+  "keywords": [
+    "agent-skills",
+    "investor-one-pager",
+    "pitch",
+    "fundraising",
+    "codex",
+    "claude-code",
+    "cursor"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "files": [
+    "LICENSE",
+    "README.md",
+    "SKILL.md",
+    "references/content-architecture.md",
+    "references/roles-and-investor-review.md"
+  ]
+}
