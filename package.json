@@ -1,7 +1,7 @@
 {
   "name": "investor-one-pager",
-  "version": "0.1.0",
-  "description": "An Agent Skill for creating and refining investor-ready one-page pitch briefs with domain expert roles and mandatory independent investor review.",
+  "version": "0.1.1",
+  "description": "An Agent Skill for turning project notes into a one-page investor pitch, with independent review and revisions to the text or editable PowerPoint slide.",
   "type": "module",
   "license": "Apache-2.0",
   "repository": {
@@ -19,7 +19,13 @@
     "fundraising",
     "codex",
     "claude-code",
-    "cursor"
+    "cursor",
+    "aicg",
+    "startup",
+    "investment-teaser",
+    "powerpoint",
+    "pptx",
+    "investor-relations"
   ],
   "engines": {
     "node": ">=22"
